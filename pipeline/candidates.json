@@ -1,0 +1,35 @@
+{
+  "election": "Alameda County Superior Court Primary",
+  "county": "Alameda",
+  "year": 2026,
+  "candidates": [
+    {
+      "name": "Cabral Bonner",
+      "office": "Alameda County Superior Court, Office #13",
+      "current_role": "Civil rights attorney",
+      "background_notes": "Oakland-based civil rights attorney endorsed by SEIU Local 1021, Alameda Labor Council AFL-CIO, and retiring Judge James Reilly.",
+      "sources": ["https://cabralbonnerforjudge.com", "https://ballotpedia.org/Cabral_Bonner"]
+    },
+    {
+      "name": "Michael Johnson",
+      "office": "Alameda County Superior Court, Office #13",
+      "current_role": "Consumer protection attorney, temporary judge since 2019",
+      "background_notes": "Consumer protection attorney serving as temporary judge since 2019. Endorsed by 35+ judges, Alameda County Sheriff Yesenia Sanchez, and the mayors of Livermore, Pleasanton, and Dublin.",
+      "sources": ["https://johnsonforjudge2026.com", "https://ballotpedia.org/Michael_P._Johnson_(Superior_Court_of_Alameda_County,_California)"]
+    },
+    {
+      "name": "Patricia Miles",
+      "office": "Alameda County Superior Court, Office #19",
+      "current_role": "Administrative law judge",
+      "background_notes": "Has served as an administrative law judge for 13 years.",
+      "sources": ["https://pmilesforjudge.com", "https://ballotpedia.org/Patricia_Miles"]
+    },
+    {
+      "name": "Selia Warren",
+      "office": "Alameda County Superior Court, Office #19",
+      "current_role": "Trial attorney",
+      "background_notes": "Trial attorney endorsed by all five Alameda County supervisors. I am a first-generation college graduate of the University of California, Berkeley, where I earned a B.A. in Psychology. I received my law degree from the University of Michigan Law School in 2004 and have been an attorney for more than twenty years. I am from the Bay Area. I was born in San Francisco, and attended public schools in Vallejo. I have been a resident of Alameda County for many years.\n\nI began my career in civil litigation in private practice before committing my career to public service. Since 2015, it has been my honor to serve the City of Oakland as a Deputy City Attorney. In that role, I have advised and represented City officials in trial and appellate courts on a vast range of matters, including complex civil rights, land use, administrative law, and elections. I have also supervised the General Government team, helping interpret state and local law, draft legislation, and advise on contracts, public ethics, and transparency laws. I am admitted to practice in all California courts, every federal district court in California, the Ninth Circuit and the United States Supreme Court.\n\nIn addition to my legal work, I am an active member of the Alameda County Bar Association, where I have served on the Judicial Appointments Evaluation Committee and the Public Entity Executive Committee. I currently serve on the City of Alameda Civil Service Board and have held leadership roles with the IFPTE Local 21 Oakland Deputy City Attorneys Chapter.\n\nAfter more than a decade serving Oakland, I am ready to continue that commitment on the bench. The judiciary plays a critical role in ensuring that the justice system functions fairly and efficiently for all. I would be honored to bring my experience, judgment, and respect for the rule of law to serve Alameda County with the same integrity and fairness that have guided my work in public service.\n\nI am proud to have the broad support of the community, including Senator Jesse Arreguín, Assemblymember Liz Ortega, the entire Alameda County Board of Supervisors, the Alameda County Democratic Party, the Alameda Labor Council and many others. Their support is a testament to my values, temperament, work ethic and experience. I would be honored to have your vote.",
+      "sources": ["https://seliawarrenforjudge.com", "https://ballotpedia.org/Selia_Warren"]
+    }
+  ]
+}

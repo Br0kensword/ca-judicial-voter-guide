@@ -1,0 +1,203 @@
+{
+  "election": "Alameda County Superior Court Primary",
+  "county": "Alameda",
+  "year": 2026,
+  "generated_at": "2026-05-21T04:49:20.472990+00:00",
+  "candidates": [
+    {
+      "name": "Cabral Bonner",
+      "office": "Alameda County Superior Court, Office #13",
+      "current_role": "Civil rights attorney",
+      "summary": "Cabral Bonner is a civil rights trial attorney with 20 years of experience representing individuals in cases involving police excessive force, employment discrimination, and civil rights violations. He earned degrees from Stanford University and Stanford Law School, and is a partner in Bonner & Bonner law firm. He has served as a mediator and judge pro tem in Alameda courts.",
+      "experience_type": "civil_rights",
+      "judicial_philosophy": {
+        "progressive": "Extensive background representing individuals against powerful institutions; endorsements from civil rights organizations and labor unions; emphasis on equity, compassion, and representing underserved communities; representation of victims of police brutality and false arrest; support from organizations advocating for police accountability.",
+        "conservative": "No strong conservative indicators identified in available materials.",
+        "neutral": "Emphasis on fair and efficient resolution of disputes; support for mediation and collaborative problem-solving; stated commitment to impartiality and respect for the law; judge pro tem experience demonstrates judicial temperament across diverse cases."
+      },
+      "endorsements": [
+        {
+          "name": "Congresswoman Lateefah Simon",
+          "affiliation": "California, 12th Congressional District"
+        },
+        {
+          "name": "Hon. James Reilly",
+          "affiliation": "Alameda County Superior Court (current Seat 13 Judge)"
+        },
+        {
+          "name": "International Longshore Warehousing Union (ILWU)",
+          "affiliation": "Labor Union"
+        },
+        {
+          "name": "Alameda County Labor Council (ALC AFL-CIO)",
+          "affiliation": "Labor Council"
+        },
+        {
+          "name": "SEIU Local 1021",
+          "affiliation": "Service Employees International Union"
+        },
+        {
+          "name": "Hon. Elizabeth L. Riles",
+          "affiliation": "Alameda County Superior Court"
+        },
+        {
+          "name": "Hon. Mark Fickes",
+          "affiliation": "Alameda County Superior Court"
+        },
+        {
+          "name": "Elaine Brown",
+          "affiliation": "Former Black Panther Party Chair; Civil Rights Advocate"
+        },
+        {
+          "name": "Wanda Johnson",
+          "affiliation": "Mother of Oscar Grant; Civil Rights Advocate"
+        },
+        {
+          "name": "Eva Patterson",
+          "affiliation": "Civil Rights Attorney; Co-founder, Equal Justice Society"
+        }
+      ],
+      "confidence": "high",
+      "sources_used": [
+        "https://cabralbonnerforjudge.com",
+        "https://ballotpedia.org/Cabral_Bonner"
+      ],
+      "caveats": "Website contains significant placeholder/Lorem Ipsum text in FAQ section, indicating incomplete development. Endorsement list is extensive and detailed. Candidate provides comprehensive detail about specific cases and clients represented, though some details are anonymized for privacy. All information derives from candidate-controlled or neutral sources."
+    },
+    {
+      "name": "Michael Johnson",
+      "office": "Alameda County Superior Court, Office #13",
+      "current_role": "Consumer protection attorney, temporary judge since 2019",
+      "summary": "Michael Johnson is a consumer protection attorney with over 30 years of residence in Alameda County who has served as a temporary judge since 2019. He has held senior leadership roles in the Alameda County Bar Association and Legal Access Alameda, with longstanding involvement in community organizations including Big Brothers Big Sisters, the Charles Houston Bar Association, and the NAACP.",
+      "experience_type": "mixed",
+      "judicial_philosophy": {
+        "progressive": "Leadership in Legal Access Alameda (nonprofit legal services); lifetime NAACP membership; Charles Houston Bar Association involvement; endorsement by administrative law judge emphasizing fairness; stated commitment to expanding access to justice for underrepresented individuals.",
+        "conservative": "No strong conservative indicators identified in available materials.",
+        "neutral": "Emphasis on fairness, integrity, and impartiality in judicial role; endorsements emphasizing professionalism and proper judicial temperament; temporary judge experience demonstrates balanced approach to adjudication; focus on access to justice suggests nonpartisan commitment to rule of law."
+      },
+      "endorsements": [
+        {
+          "name": "Hon. Charles Smiley",
+          "affiliation": "Associate Justice, California First District Court of Appeals"
+        },
+        {
+          "name": "Hon. Winifred Y. Smith (ret.)",
+          "affiliation": "Past Presiding Judge, Alameda County Superior Court"
+        },
+        {
+          "name": "Susan F. Lee",
+          "affiliation": "Administrative Law Judge"
+        },
+        {
+          "name": "Yesenia Sanchez",
+          "affiliation": "Alameda County Sheriff"
+        },
+        {
+          "name": "Mayors of Livermore, Pleasanton, and Dublin",
+          "affiliation": "Municipal Officials"
+        }
+      ],
+      "confidence": "medium",
+      "sources_used": [
+        "https://johnsonforjudge2026.com",
+        "https://ballotpedia.org/Michael_Johnson"
+      ],
+      "caveats": "Limited detailed information available on candidate's specific legal experience and case background. Ballotpedia page appears to be a disambiguation page rather than candidate-specific information. Campaign website provides endorsements but limited substantive detail on candidate's judicial philosophy or specific positions. Background notes indicate endorsement by 35+ judges and municipal officials, but full list not available in retrieved sources. Consumer protection practice area not detailed in available materials."
+    },
+    {
+      "name": "Patricia Miles",
+      "office": "Alameda County Superior Court, Office #19",
+      "current_role": "Administrative law judge",
+      "summary": "Patricia Miles is an attorney with 30+ years of legal experience who has served as an Administrative Law Judge (ALJ) at the California Public Utilities Commission since 2013. She holds leadership positions in the California Association of Black Lawyers and serves on mediation and judicial council panels for federal courts.",
+      "experience_type": "administrative",
+      "judicial_philosophy": {
+        "progressive": "Passion for addressing youth at risk, gun violence, school-to-prison pipeline, housing and food insecurity; support for first-time offender rehabilitation; emphasis on equal justice and treating every person with dignity; endorsement by state administrative judges and community advocates.",
+        "conservative": "Support for adequate law enforcement resources; commitment to protecting rule of law; no strong progressive or conservative partisan indicators.",
+        "neutral": "13 years as ALJ provides administrative hearing and decision-making experience; emphasis on fairness, impartiality, and transparency in judicial service; focus on balanced evaluation of evidence; commitment to equal treatment under law without ideological framing."
+      },
+      "endorsements": [
+        {
+          "name": "Hon. Justice Charles A. Smiley",
+          "affiliation": "First District Court of Appeal"
+        },
+        {
+          "name": "Hon. Gail Bereola (ret.)",
+          "affiliation": "Alameda Superior Court"
+        },
+        {
+          "name": "John George Democratic Club",
+          "affiliation": "Democratic Political Organization"
+        },
+        {
+          "name": "International Brotherhood of Teamsters \u2014 Joint Council 7",
+          "affiliation": "Labor Union"
+        },
+        {
+          "name": "California Attorneys, Administrative Law Judges and Hearing Officers in State Employment",
+          "affiliation": "Professional Organization"
+        },
+        {
+          "name": "Black Women Organized for Political Action",
+          "affiliation": "Political Action Committee"
+        }
+      ],
+      "confidence": "high",
+      "sources_used": [
+        "https://pmilesforjudge.com",
+        "https://ballotpedia.org/Patricia_Miles"
+      ],
+      "caveats": "Limited information available regarding private practice experience prior to becoming ALJ. Candidate did not complete Ballotpedia's Candidate Connection survey, limiting access to detailed responses to standardized questions. Website content provides comprehensive platform but relatively limited biographical detail on specific cases or litigation background. Judicial endorsements are substantial but primarily from administrative and lower-court judiciary."
+    },
+    {
+      "name": "Selia Warren",
+      "office": "Alameda County Superior Court, Office #19",
+      "current_role": "Trial attorney",
+      "summary": "Selia Warren is a trial attorney with over 20 years of legal experience who has served as a Deputy City Attorney for the City of Oakland since 2015, handling complex civil rights, land use, administrative law, and elections matters. She earned her law degree from the University of Michigan Law School and is admitted to practice in all California courts and federal courts.",
+      "experience_type": "mixed",
+      "judicial_philosophy": {
+        "progressive": "Endorsement by Democratic elected officials and labor unions; support from civil rights and LGBTQ+ advocacy organizations; emphasis on fairness and integrity in service to all; broad labor union support; women's advocacy group endorsements.",
+        "conservative": "No strong conservative indicators identified; emphasis on rule of law and institutional integrity.",
+        "neutral": "Experience in public service and government litigation; commitment to fairness and integrity in judicial role; focus on ensuring justice system functions fairly and efficiently; stated respect for rule of law; administrative law and civil rights expertise suggests balanced approach."
+      },
+      "endorsements": [
+        {
+          "name": "Alameda County Board of Supervisors",
+          "affiliation": "All five supervisors"
+        },
+        {
+          "name": "State Rep. Liz Ortega",
+          "affiliation": "California Democratic Representative"
+        },
+        {
+          "name": "Senator Jesse Arregu\u00edn",
+          "affiliation": "California State Senator (implied from background notes)"
+        },
+        {
+          "name": "Alameda County Labor Council (ALC AFL-CIO)",
+          "affiliation": "Labor Council"
+        },
+        {
+          "name": "SEIU Local 1021",
+          "affiliation": "Service Employees International Union"
+        },
+        {
+          "name": "Alameda County Democratic Party",
+          "affiliation": "Political Party"
+        },
+        {
+          "name": "San Francisco Chronicle Editorial Board",
+          "affiliation": "Media Organization"
+        },
+        {
+          "name": "Asian Pacific American Democratic Caucus",
+          "affiliation": "Political Organization"
+        }
+      ],
+      "confidence": "medium",
+      "sources_used": [
+        "https://ballotpedia.org/Selia_Warren"
+      ],
+      "caveats": "Candidate website (https://seliawarrenforjudge.com) could not be retrieved, limiting direct access to candidate's own platform and messaging. Extensive biographical information provided in background notes not verified against independent sources. Did not complete Ballotpedia's Candidate Connection survey, limiting standardized information. Campaign endorsements are substantial but detailed policy positions and judicial philosophy must be inferred from employment history and endorsement patterns rather than explicit candidate statements."
+    }
+  ]
+}

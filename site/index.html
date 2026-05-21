@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CA Judicial Voter Guide</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1 id="election-title">Judicial Voter Guide</h1>
+      <p class="county-label" id="county-label"></p>
+      <p class="disclaimer">
+        This guide is produced by an automated pipeline using publicly available candidate
+        information and AI analysis. It is intended as a neutral civic resource. It does not
+        represent an endorsement of any candidate.
+      </p>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div id="loading-state" class="state-message">
+      <p>Loading candidate data&hellip;</p>
+    </div>
+
+    <div id="error-state" class="state-message hidden">
+      <p class="error-text">Could not load candidate data. Please ensure <code>site/data/candidates.json</code> exists and try again.</p>
+    </div>
+
+    <div id="guide-content" class="hidden"></div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>Data generated: <span id="generated-at">&mdash;</span></p>
+      <p>Source data and pipeline available on GitHub.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

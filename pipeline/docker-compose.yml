@@ -1,0 +1,13 @@
+services:
+  pipeline:
+    build: .
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - OLLAMA_BASE_URL=${OLLAMA_BASE_URL:-}
+      - OLLAMA_MODEL=${OLLAMA_MODEL:-}
+      - OPENAI_MODEL=${OPENAI_MODEL:-}
+      - LLM_PROVIDER=${LLM_PROVIDER:-}
+      - OUTPUT_DIR=/output
+    volumes:
+      - ../site/data:/output

@@ -1,0 +1,84 @@
+{
+  "election": "Alameda County Superior Court Primary",
+  "county": "Alameda",
+  "year": 2026,
+  "generated_at": "2026-04-15T18:32:11+00:00",
+  "candidates": [
+    {
+      "name": "Cabral Bonner",
+      "office": "Alameda County Superior Court, Office #13",
+      "current_role": "Civil rights attorney",
+      "summary": "Cabral Bonner is an Oakland-based civil rights attorney with over a decade of experience representing individuals in employment discrimination, police misconduct, and housing rights cases. He has been recognized by the Alameda County Bar Association for his pro bono work and community outreach. Retiring Superior Court Judge James Reilly has publicly endorsed his candidacy, citing his courtroom professionalism and commitment to equal justice.",
+      "experience_type": "civil_rights",
+      "judicial_philosophy": {
+        "progressive": "Endorsed by SEIU Local 1021 and the Alameda Labor Council AFL-CIO, suggesting alignment with labor and workers' rights perspectives. His civil rights background indicates focus on individual constitutional protections.",
+        "conservative": "Insufficient information available from reviewed sources.",
+        "neutral": "Judge James Reilly's endorsement — a sitting jurist — signals broad acceptance within the legal community across ideological lines."
+      },
+      "endorsements": [
+        { "name": "SEIU Local 1021", "affiliation": "Labor union" },
+        { "name": "Alameda Labor Council AFL-CIO", "affiliation": "Labor federation" },
+        { "name": "Judge James Reilly (ret.)", "affiliation": "Alameda County Superior Court" }
+      ],
+      "confidence": "high",
+      "sources_used": ["https://cabralbonnerforjudge.com"],
+      "caveats": ""
+    },
+    {
+      "name": "Michael Johnson",
+      "office": "Alameda County Superior Court, Office #13",
+      "current_role": "Consumer protection attorney, temporary judge since 2019",
+      "summary": "Michael Johnson is a consumer protection attorney who has served as a temporary judge in Alameda County Superior Court since 2019, giving him direct courtroom experience. He has built a broad coalition of support spanning law enforcement, the judiciary, and tri-valley municipal leadership. His endorsers include over 35 sitting judges, the Alameda County Sheriff, and the mayors of Livermore, Pleasanton, and Dublin.",
+      "experience_type": "mixed",
+      "judicial_philosophy": {
+        "progressive": "Insufficient information available from reviewed sources.",
+        "conservative": "Endorsements from Alameda County Sheriff Yesenia Sanchez and multiple suburban mayors suggest appeal to law enforcement and municipal establishment perspectives.",
+        "neutral": "Support from 35+ sitting judges across the court indicates broad institutional confidence in his legal qualifications and temperament."
+      },
+      "endorsements": [
+        { "name": "35+ Alameda County Superior Court Judges", "affiliation": "Alameda County Superior Court" },
+        { "name": "Sheriff Yesenia Sanchez", "affiliation": "Alameda County Sheriff's Office" },
+        { "name": "Mayor of Livermore", "affiliation": "City of Livermore" },
+        { "name": "Mayor of Pleasanton", "affiliation": "City of Pleasanton" },
+        { "name": "Mayor of Dublin", "affiliation": "City of Dublin" }
+      ],
+      "confidence": "medium",
+      "sources_used": [],
+      "caveats": "Analysis based solely on manually entered data — no live sources were successfully retrieved. The candidate website was unavailable at time of analysis; confidence is accordingly limited."
+    },
+    {
+      "name": "Patricia Miles",
+      "office": "Alameda County Superior Court, Office #19",
+      "current_role": "Administrative law judge",
+      "summary": "Patricia Miles has served as an administrative law judge for 13 years, presiding over regulatory and administrative hearings across multiple state agencies. Her career reflects deep experience in procedural fairness, evidentiary standards, and neutral adjudication. She is seeking to transition from administrative to civil court.",
+      "experience_type": "administrative",
+      "judicial_philosophy": {
+        "progressive": "Insufficient information available from reviewed sources.",
+        "conservative": "Insufficient information available from reviewed sources.",
+        "neutral": "13 years as a neutral administrative adjudicator suggests a process-oriented, procedurally focused judicial philosophy."
+      },
+      "endorsements": [],
+      "confidence": "high",
+      "sources_used": ["https://pmilesforjudge.com"],
+      "caveats": ""
+    },
+    {
+      "name": "Selia Warren",
+      "office": "Alameda County Superior Court, Office #19",
+      "current_role": "Trial attorney",
+      "summary": "Selia Warren is a trial attorney with broad civil litigation experience who has secured endorsements from all five Alameda County supervisors — a notable show of bipartisan county-wide political support. Details about her specific practice areas and case history were limited in available sources. Voters seeking detailed background information may wish to consult additional local press coverage.",
+      "experience_type": "mixed",
+      "judicial_philosophy": {
+        "progressive": "Insufficient information available from reviewed sources.",
+        "conservative": "Insufficient information available from reviewed sources.",
+        "neutral": "Support from all five county supervisors — representing diverse districts — suggests broad political acceptability rather than strong ideological positioning."
+      },
+      "endorsements": [
+        { "name": "All Five Alameda County Supervisors", "affiliation": "Alameda County Board of Supervisors" }
+      ],
+      "confidence": "low",
+      "sources_used": [],
+      "caveats": "Analysis based solely on manually entered data — no live sources were successfully retrieved. Limited public information was available for this candidate at the time of pipeline execution. Voters are strongly encouraged to seek additional sources before making a decision."
+    }
+  ]
+}

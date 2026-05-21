@@ -1,0 +1,282 @@
+/* ---- Custom properties ---- */
+:root {
+  --slate-900: #0f172a;
+  --slate-700: #334155;
+  --slate-500: #64748b;
+  --slate-200: #e2e8f0;
+  --slate-100: #f1f5f9;
+  --white: #ffffff;
+  --teal-600: #0d9488;
+  --teal-100: #ccfbf1;
+  --navy-800: #1e3a5f;
+
+  --conf-high-bg: #dcfce7;
+  --conf-high-text: #166534;
+  --conf-med-bg: #fef9c3;
+  --conf-med-text: #854d0e;
+  --conf-low-bg: #fee2e2;
+  --conf-low-text: #991b1b;
+}
+
+/* ---- Reset / base ---- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--slate-100);
+  color: var(--slate-900);
+  line-height: 1.6;
+}
+
+/* ---- Header ---- */
+header {
+  background: var(--navy-800);
+  color: var(--white);
+  padding: 2rem 1rem;
+}
+
+.header-inner {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+header h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.county-label {
+  font-size: 1rem;
+  color: var(--teal-100);
+  margin-bottom: 0.75rem;
+}
+
+.disclaimer {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  max-width: 680px;
+}
+
+/* ---- Main ---- */
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.hidden { display: none !important; }
+
+.state-message {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--slate-500);
+}
+
+.error-text { color: var(--conf-low-text); }
+
+/* ---- Race sections ---- */
+.race-section { margin-bottom: 3rem; }
+
+.race-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--navy-800);
+  border-bottom: 3px solid var(--teal-600);
+  padding-bottom: 0.4rem;
+  margin-bottom: 1.25rem;
+}
+
+/* ---- Candidate cards ---- */
+.candidate-card {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.07);
+  margin-bottom: 1.25rem;
+  overflow: hidden;
+}
+
+.card-header {
+  padding: 1rem 1.25rem 0.75rem;
+  border-bottom: 1px solid var(--slate-200);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.card-header h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--slate-900);
+  flex: 1;
+  min-width: 0;
+}
+
+.current-role {
+  font-size: 0.85rem;
+  color: var(--slate-500);
+  margin-top: 0.1rem;
+}
+
+/* ---- Confidence badge ---- */
+.confidence-badge {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.confidence-high {
+  background: var(--conf-high-bg);
+  color: var(--conf-high-text);
+}
+
+.confidence-medium {
+  background: var(--conf-med-bg);
+  color: var(--conf-med-text);
+}
+
+.confidence-low {
+  background: var(--conf-low-bg);
+  color: var(--conf-low-text);
+}
+
+/* ---- Caveats notice ---- */
+.caveats-notice {
+  margin: 0.75rem 1.25rem;
+  padding: 0.6rem 0.9rem;
+  background: #fff1f2;
+  border-left: 4px solid #f87171;
+  border-radius: 4px;
+  font-size: 0.82rem;
+  color: var(--conf-low-text);
+}
+
+/* ---- Tabs ---- */
+.tab-buttons {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--slate-200);
+  padding: 0 1.25rem;
+  overflow-x: auto;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--slate-500);
+  cursor: pointer;
+  white-space: nowrap;
+  margin-bottom: -1px;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.tab-btn:hover { color: var(--teal-600); }
+
+.tab-btn.active {
+  color: var(--teal-600);
+  border-bottom-color: var(--teal-600);
+  font-weight: 600;
+}
+
+.tab-panel { display: none; padding: 1rem 1.25rem 1.25rem; }
+.tab-panel.active { display: block; }
+
+/* ---- Tab content ---- */
+.summary-text {
+  font-size: 0.92rem;
+  color: var(--slate-700);
+}
+
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.philosophy-item {
+  background: var(--slate-100);
+  border-radius: 6px;
+  padding: 0.6rem 0.75rem;
+}
+
+.philosophy-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--slate-500);
+  margin-bottom: 0.25rem;
+}
+
+.philosophy-text {
+  font-size: 0.82rem;
+  color: var(--slate-700);
+}
+
+.endorsements-list {
+  list-style: none;
+  margin-top: 0.25rem;
+}
+
+.endorsements-list li {
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--slate-100);
+  font-size: 0.88rem;
+}
+
+.endorsements-list li:last-child { border-bottom: none; }
+
+.endorsement-name { font-weight: 600; color: var(--slate-900); }
+.endorsement-affil { color: var(--slate-500); font-size: 0.82rem; }
+
+.no-endorsements { color: var(--slate-500); font-style: italic; font-size: 0.88rem; }
+
+.sources-list {
+  list-style: none;
+  margin-top: 0.25rem;
+}
+
+.sources-list li { padding: 0.2rem 0; font-size: 0.88rem; }
+
+.source-link {
+  color: var(--teal-600);
+  word-break: break-all;
+}
+
+.source-link:hover { text-decoration: underline; }
+
+.no-sources { color: var(--slate-500); font-style: italic; font-size: 0.88rem; }
+
+/* ---- Footer ---- */
+footer {
+  background: var(--slate-900);
+  color: #94a3b8;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 0.8rem;
+}
+
+.footer-inner p + p { margin-top: 0.25rem; }
+
+/* ---- Responsive ---- */
+@media (max-width: 640px) {
+  header { padding: 1.25rem 0.75rem; }
+  header h1 { font-size: 1.3rem; }
+  main { padding: 1.25rem 0.75rem; }
+  .card-header { padding: 0.75rem 1rem 0.6rem; }
+  .tab-buttons { padding: 0 0.75rem; }
+  .tab-btn { font-size: 0.78rem; padding: 0.5rem 0.6rem; }
+  .tab-panel { padding: 0.75rem 1rem 1rem; }
+  .caveats-notice { margin: 0.5rem 0.75rem; }
+}
